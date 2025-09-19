@@ -1,0 +1,28 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+.home {
+  width: 100%;
+  height: 100vh;
+background-image: url("/assets/images/download.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;   /* تخلي الصورة تملأ المساحة كلها */
+  background-position: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+img{
+width: 250px;
+height: 250px;
+border-radius: 50%;
+}
+  /* تركز الصورة في النص */
+}
+
+
